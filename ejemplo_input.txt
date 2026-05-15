@@ -1,0 +1,21 @@
+Anthropic lanza Claude 3.5 Sonnet, su modelo de IA más avanzado hasta la fecha
+
+Anthropic, la empresa de inteligencia artificial de seguridad, ha presentado hoy Claude 3.5 Sonnet, 
+un modelo de lenguaje que supera en benchmarks clave tanto a GPT-4o como a Gemini 1.5 Pro en tareas 
+de razonamiento, codificación y comprensión de imágenes.
+
+El modelo destaca especialmente en programación: según los datos internos de Anthropic, Claude 3.5 
+Sonnet resuelve el 64% de los problemas en SWE-Bench, el benchmark estándar de la industria para 
+medir la capacidad de los modelos en tareas de ingeniería de software reales.
+
+Además, Anthropic introdujo "Artifacts", una nueva función en claude.ai que permite a los usuarios 
+generar documentos, código y otros artefactos en tiempo real dentro de la conversación. Esta 
+característica ya está disponible para todos los usuarios de la versión gratuita y Pro.
+
+La compañía también señaló mejoras significativas en velocidad: Claude 3.5 Sonnet es dos veces más 
+rápido que Claude 3 Opus y cuesta un 80% menos, lo que abre la puerta a despliegues empresariales 
+a gran escala que antes eran prohibitivos en costo.
+
+Este lanzamiento llega en un momento crítico para Anthropic, que recientemente cerró una ronda de 
+financiación de 4.000 millones de dólares liderada por Amazon, consolidando su posición como uno 
+de los principales competidores en la carrera por la IA general.
